@@ -25,7 +25,7 @@ jobs:
         with:
           go-version-file: ./go.mod
           cache: false
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           only-new-issues: ${{ github.event_name == 'pull_request' }}
           version: latest
